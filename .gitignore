@@ -1,0 +1,14 @@
+# Audio files
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.aac
+*.ogg
+*.flac
+
+# Output/generated files
+outputs/
+
+# OS files
+.DS_Store
